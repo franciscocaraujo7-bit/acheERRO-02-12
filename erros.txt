@@ -1,0 +1,15 @@
+Falta da lincagem entre o INDEX e o SCRIPT.
+o ID esta maiusculo e o outro minusculo.
+o nome titulo, que tem que ser title.
+titulo com (T) maiusculo e o outro minusculo.
+json como resposta.
+json faltando parenteses no final.
+Erro faltando (R) no final.
+Error com letra maiuscula no inicio.
+faltando (async) antes da função.
+faltou (await) antes do (fetch).
+! antes de (resposta).
+tirar os codigos do console.log e deixar somente o (post).
+(error) depois do catch.
+console.log e não(console.eror).
+
